@@ -24,8 +24,8 @@
 .DS_Store
 *.pem
 
-# учебные материалы
-/docs/*.pdf
+# исходная методичка
+/docs/WT-*.pdf
 
 # debug
 npm-debug.log*

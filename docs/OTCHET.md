@@ -466,17 +466,17 @@ Route (app)
 
 ## 13. Публикация в GitHub
 
-Локальный Git-репозиторий создан, проект закоммичен. Для публикации на GitHub
-необходимо создать пустой репозиторий `wt-lab11-nextjs-yushkevich` и выполнить:
+Проект опубликован в GitHub:
 
-```bash
-git remote add origin https://github.com/USERNAME/wt-lab11-nextjs-yushkevich.git
-git branch -M main
-git push -u origin main
+**https://github.com/Balur77/wt-lab11-nextjs-yushkevich**
+
+История коммитов:
+
+```text
+7816feb Добавлен отчёт по лабораторной работе и скриншоты
+14c104b Добавлены страницы, компоненты, API и дополнительные задания
+d0b8384 Initial commit from Create Next App
 ```
-
-**Ссылка на GitHub-репозиторий:** _добавляется после публикации проекта в
-аккаунте студента._
 
 ## 14. Ответы на контрольные вопросы
 
