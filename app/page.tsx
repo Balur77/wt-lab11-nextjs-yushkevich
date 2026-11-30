@@ -1,69 +1,48 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="container page">
+      <section className="hero">
+        <p className="eyebrow">Лабораторная работа WT-11</p>
+        <h1>Web-технологии</h1>
+        <p className="lead">
+          Обзорная работа по Next.js. Разработка современных веб-приложений с
+          использованием React и Next.js.
+        </p>
+        <div className="hero__actions">
+          <Link className="button" href="/products">
+            Перейти к товарам
+          </Link>
+          <Link className="button button--secondary" href="/about">
+            О приложении
+          </Link>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+
+      <section className="section">
+        <h2>Разделы приложения</h2>
+        <nav className="card-grid" aria-label="Разделы приложения">
+          <Link className="card-link" href="/about">
+            <span className="card-link__title">О приложении</span>
+            <span className="card-link__text">
+              Информация о дисциплине и учебном проекте.
+            </span>
+          </Link>
+          <Link className="card-link" href="/products">
+            <span className="card-link__title">Товары</span>
+            <span className="card-link__text">
+              Каталог интернет-магазина, данные из API.
+            </span>
+          </Link>
+          <Link className="card-link" href="/contacts">
+            <span className="card-link__title">Контакты</span>
+            <span className="card-link__text">
+              Адрес, телефон и электронная почта магазина.
+            </span>
+          </Link>
+        </nav>
+      </section>
+    </main>
   );
 }
